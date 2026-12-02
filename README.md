@@ -49,6 +49,7 @@ A privacy-first Chrome/Brave extension built with React and TypeScript to estima
 
 - GitHub: [@demonDivesh](https://github.com/demonDivesh)
 - LinkedIn: [Divesh Sharma](https://www.linkedin.com/in/-divesh-sharma/)
+- Mail: divesh.sharma.bhardwaj@gmail.com
 
 ---
 
